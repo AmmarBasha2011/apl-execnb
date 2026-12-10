@@ -1,20 +1,20 @@
 {
-  "name": "execnb",
-  "package": "execnb",
-  "version": "1.0.0",
-  "title": "مكتبة execnb للغة APL",
-  "description": "مكتبة execnb للغة APL. كلمات عربية للغة APL تلف حزمة execnb.",
-  "entry": "execnb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "execnb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "execnb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-execnb"
+ "name": "execnb",
+ "package": "execnb",
+ "version": "1.0.0",
+ "title": "مكتبة execnb للغة APL",
+ "description": "تنفيذ خلايا الدفاتر والتقاط مخرجاتها بأسماء عربية: المخرجات والأخطاء والتنفيذ.",
+ "entry": "execnb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "execnb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "execnb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-execnb"
 }
